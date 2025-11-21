@@ -1,0 +1,204 @@
+{
+  "leads": [
+    {
+      "id": 1,
+      "name": "Customer 1",
+      "phone": "+91 98010001",
+      "requirement": "Need 51 units of cement bags",
+      "location": "Mumbai",
+      "budget": 5100,
+      "timestamp": "2025-01-02T12:00:00Z",
+      "status": "NEW"
+    },
+    {
+      "id": 2,
+      "name": "Customer 2",
+      "phone": "+91 98020002",
+      "requirement": "Need 20 units of window panels",
+      "location": "Pune",
+      "budget": 5200,
+      "timestamp": "2025-02-01T12:00:00Z",
+      "status": "NEW"
+    },
+    {
+      "id": 3,
+      "name": "Customer 3",
+      "phone": "+91 98030003",
+      "requirement": "Need 500 units of TMT bars",
+      "location": "Satara",
+      "budget": 5300,
+      "timestamp": "2025-04-03T12:00:00Z",
+      "status": "NEW"
+    },
+    {
+      "id": 4,
+      "name": "Customer 4",
+      "phone": "+91 98040004",
+      "requirement": "Need 10 units of doors",
+      "location": "Solapur",
+      "budget": 5400,
+      "timestamp": "2025-03-04T12:00:00Z",
+      "status": "NEW"
+    },
+    {
+      "id": 5,
+      "name": "Customer 5",
+      "phone": "+91 98050005",
+      "requirement": "Need 30 units of glass panels",
+      "location": "Kolhapur",
+      "budget": 5500,
+      "timestamp": "2025-06-05T12:00:00Z",
+      "status": "NEW"
+    },
+    {
+      "id": 6,
+      "name": "Customer 6",
+      "phone": "+91 98060006",
+      "requirement": "Need 3 units of TVs",
+      "location": "Latur",
+      "budget": 5600,
+      "timestamp": "2025-05-06T12:00:00Z",
+      "status": "NEW"
+    },
+    {
+      "id": 7,
+      "name": "Customer 7",
+      "phone": "+91 98070007",
+      "requirement": "Need 15 units of CCTV cameras",
+      "location": "Chinchwad",
+      "budget": 5700,
+      "timestamp": "2025-08-07T12:00:00Z",
+      "status": "NEW"
+    },
+    {
+      "id": 8,
+      "name": "Customer 8",
+      "phone": "+91 98080008",
+      "requirement": "Need 600 units of tiles",
+      "location": "Baramati",
+      "budget": 5800,
+      "timestamp": "2025-07-08T12:00:00Z",
+      "status": "NEW"
+    },
+    {
+      "id": 9,
+      "name": "Customer 9",
+      "phone": "+91 98090009",
+      "requirement": "Need 4 units of floor carpet",
+      "location": "Jalgaon",
+      "budget": 5900,
+      "timestamp": "2025-10-09T12:00:00Z",
+      "status": "NEW"
+    },
+    {
+      "id": 10,
+      "name": "Customer 10",
+      "phone": "+91 98100010",
+      "requirement": "Need 100 units of laptops",
+      "location": "Bengaluru",
+      "budget": 6000,
+      "timestamp": "2025-09-10T12:00:00Z",
+      "status": "NEW"
+    },
+    {
+      "id": 11,
+      "name": "Customer 11",
+      "phone": "+91 98110011",
+      "requirement": "Need 1 unit of wi-fi router",
+      "location": "Hyderabad",
+      "budget": 6100,
+      "timestamp": "2025-11-10T12:00:00Z",
+      "status": "NEW"
+    },
+    {
+      "id": 12,
+      "name": "Customer 12",
+      "phone": "+91 98120012",
+      "requirement": "Need 100 units of bulbs",
+      "location": "Chennai",
+      "budget": 6200,
+      "timestamp": "2025-10-11T12:00:00Z",
+      "status": "NEW"
+    },
+    {
+      "id": 13,
+      "name": "Customer 13",
+      "phone": "+91 98130013",
+      "requirement": "Need 5 units of cupboards",
+      "location": "Kochi",
+      "budget": 6300,
+      "timestamp": "2025-11-08T12:00:00Z",
+      "status": "NEW"
+    },
+    {
+      "id": 14,
+      "name": "Customer 14",
+      "phone": "+91 98140014",
+      "requirement": "Need 4 units of beds",
+      "location": "Nanded",
+      "budget": 6400,
+      "timestamp": "2025-05-10T12:00:00Z",
+      "status": "NEW"
+    },
+    {
+      "id": 15,
+      "name": "Customer 15",
+      "phone": "+91 98150015",
+      "requirement": "Need 8 units of railing",
+      "location": "Ayodhya",
+      "budget": 6500,
+      "timestamp": "2025-07-01T12:00:00Z",
+      "status": "NEW"
+    },
+    {
+      "id": 16,
+      "name": "Customer 16",
+      "phone": "+91 98160016",
+      "requirement": "Need 50 units of clothe hangers",
+      "location": "Mathura",
+      "budget": 6600,
+      "timestamp": "2025-01-07T12:00:00Z",
+      "status": "NEW"
+    },
+    {
+      "id": 17,
+      "name": "Customer 17",
+      "phone": "+91 98170017",
+      "requirement": "Need 67 units of construction material",
+      "location": "Kashi",
+      "budget": 6700,
+      "timestamp": "2025-08-02T12:00:00Z",
+      "status": "NEW"
+    },
+    {
+      "id": 18,
+      "name": "Customer 18",
+      "phone": "+91 98180018",
+      "requirement": "Need 68 units of construction material",
+      "location": "Nagpur",
+      "budget": 6800,
+      "timestamp": "2025-02-05T12:00:00Z",
+      "status": "NEW"
+    },
+    {
+      "id": 19,
+      "name": "Customer 19",
+      "phone": "+91 98190019",
+      "requirement": "Need 69 units of construction material",
+      "location": "Navi Mumbai",
+      "budget": 6900,
+      "timestamp": "2025-11-11T12:00:00Z",
+      "status": "NEW"
+    },
+    {
+      "id": 20,
+      "name": "Customer 20",
+      "phone": "+91 98200020",
+      "requirement": "Need 70 units of construction material",
+      "location": "Delhi",
+      "budget": 7000,
+      "timestamp": "2025-11-21T12:00:00Z",
+      "status": "NEW"
+    }
+  ]
+}
